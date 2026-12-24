@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hey all, I'm PixelForge18
 
-<!--
-**PixelForge18/PixelForge18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack engineer who big on blogging
 
-Here are some ideas to get you started:
+**What do you work with?**
+Python & Flask, Elixir, Python & FastAPI, Haskell, Scala, C#.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Which languages do you speak?**
+Conversational Thai.
+
+**What do you do?**
+I'm a full-stack engineer. There is always a bug. Based in Wuhan.
+
+**What are you working on right now?**
+Learning TypeScript and Haskell; Around Wuhan.
+
+---
+
+_Premature optimization is the root of all evil. — Donald Knuth_
